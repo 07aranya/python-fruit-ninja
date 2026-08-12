@@ -1,0 +1,12 @@
+# Ignore downloaded MediaPipe model
+hand_landmarker.task
+
+# Ignore generated user data
+fn_data.json
+
+# Ignore downloaded fonts folder
+fn_fonts/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
