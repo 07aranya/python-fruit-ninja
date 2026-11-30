@@ -1,0 +1,7 @@
+MediaPipe Tasks Vision 0.10.32
+https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.32
+The MediaPipe Authors. Distributed under the Apache License, Version 2.0.
+See LICENSE.txt.
+
+The Hand Landmarker FP16 model bundle is distributed by Google:
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
